@@ -121,6 +121,26 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://mamachoice.co.il/articles/tachposot-lepurim-shelot-vetshuvot</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mamachoice.co.il/articles/tachposot-letinokot-lepurim</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mamachoice.co.il/articles/tachposot-lepurim-lebanot</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mamachoice.co.il/articles/tachposot-lepurim-levanim</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://mamachoice.co.il/search</loc>
     <lastmod>2026-10-09</lastmod>
     <priority>0.6</priority>
